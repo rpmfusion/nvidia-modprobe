@@ -1,6 +1,6 @@
 Name:           nvidia-modprobe
 Epoch:          3
-Version:        620.73.04
+Version:        620.85.02
 Release:        1%{?dist}
 Summary:        Load the NVIDIA kernel module and create NVIDIA character device files
 
@@ -43,6 +43,9 @@ chmod -x %{buildroot}%{_mandir}/man1/nvidia-modprobe.1.*
 
 
 %changelog
+* Wed Dec 02 2026 Leigh Scott <leigh123linux@gmail.com> - 3:620.85.02-1
+- Update to 620.85.02 release
+
 * Thu Nov 19 2026 Leigh Scott <leigh123linux@gmail.com> - 3:620.73.04-1
 - Update to 620.73.04 release
 
